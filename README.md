@@ -1,2 +1,7 @@
-# demo-lo-presti-abogados-estudio-juridico
-Demo web para LO PRESTI ABOGADOS - ESTUDIO JURIDICO — diseñada por eterlab.
+# LO PRESTI ABOGADOS - ESTUDIO JURIDICO
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
